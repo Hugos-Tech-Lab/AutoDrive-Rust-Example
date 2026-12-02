@@ -1,0 +1,10 @@
+[package]
+name = "runner"
+edition = "2024"
+
+[[bin]]
+name = "runner"
+path = "main.rs"
+
+[dependencies]
+auto-drive-cli = "0.0.1"

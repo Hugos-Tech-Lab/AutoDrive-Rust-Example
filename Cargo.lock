@@ -11,19 +11,19 @@ dependencies = [
 
 [[package]]
 name = "auto-drive-sdk"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5ecd4410a30a71e6101420e090911f9c2d66f3d0707ad897d13e43ecebe200d7"
+checksum = "6623188636c0823eacd09a831e9f6b536056dff52d1141ce9c264fa21992b2c3"
 dependencies = [
  "auto-drive-sdk-macros",
- "the-beginner-car-wasm-sdk",
+ "the-beginner-car-wasm-protocol",
 ]
 
 [[package]]
 name = "auto-drive-sdk-macros"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fb681416cef7e33e750491d4e7275cda4a23ca2fccafc5d6fb836cda5b9ba5f6"
+checksum = "c1ab911ad8bc32ca23c76f204741deb9f9f5f379927c2a5831a407ba37751d60"
 dependencies = [
  "quote",
  "syn",
@@ -59,10 +59,10 @@ dependencies = [
 ]
 
 [[package]]
-name = "the-beginner-car-wasm-sdk"
-version = "0.0.2"
+name = "the-beginner-car-wasm-protocol"
+version = "0.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "745d6e5d495221c6273b45d8c46ac58ddb5d523ef933b6464472ad9ed3db0849"
+checksum = "b2b7e283b5be45256bc48f3777483a643231b10c19c037631d24d4b1b30213c7"
 dependencies = [
  "proc-macro2",
  "syn",
