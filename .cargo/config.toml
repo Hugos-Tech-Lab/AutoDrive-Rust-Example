@@ -13,8 +13,6 @@ runner = [
 ]
 rustflags = [
     "-C",
-    "target-feature=-reference-types,-multivalue",
-    "-C",
     "link-arg=-z",
     "-C",
     "link-arg=stack-size=16384",

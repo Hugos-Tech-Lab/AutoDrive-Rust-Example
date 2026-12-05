@@ -1,7 +1,7 @@
 #![no_main]
 #![no_std]
 
-use auto_drive_sdk::{hardware::the_beginner_car::TheBeginnerCar, utils::delay};
+use auto_drive_sdk::{hardware::the_beginner_car::TheBeginnerCar, utils::{delay, print}};
 
 // pub fn is_far_left_on_line(the_beginner_car: &TheBeginnerCar) -> bool {
 //     the_beginner_car.get_ir_front_far_left_value() > 25_000
@@ -59,14 +59,31 @@ use auto_drive_sdk::{hardware::the_beginner_car::TheBeginnerCar, utils::delay};
 
 // set_rpm();
 
+// #[externref]
+// #[link(wasm_import_module = "host")]
+// unsafe extern "C" {
+//     fn process_car_context(
+//         context: &Resource<CarContext>
+//     ) -> u32;
+// }
+
+// #[unsafe(no_mangle)]
+// pub extern "C" fn calculate() -> (i32, i64) {
+//     (10, 20)
+// }
+
 #[auto_drive_sdk::main]
 fn main(the_beginner_car: TheBeginnerCar) {
+    // panic!();
+    // calculate();
+    // let a = get_reference();
         // the_beginner_car.set_motor_left_speed(-127);
         // the_beginner_car.set_motor_right_speed(127);
 
-        the_beginner_car.wheel_left.motor.set_pwm(12);
-        // the_beginner_car.set_rpm();
-        delay(950);
+        the_beginner_car.wheel_left.motor.set_pwm(-100);
+        the_beginner_car.wheel_right.motor.set_pwm(-100);
+        print("Hello");
+        delay(9500);
 
     // while is_everything_on_line(&the_beginner_car) {
     //     the_beginner_car.set_motor_left_speed(100);
